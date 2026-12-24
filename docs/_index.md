@@ -3,12 +3,14 @@ title: Kleym
 linkTitle: Introduction
 toc: false
 summary: Project scope, intent, and documentation map for kleym.
-description: Kleym translates Gateway API Inference Extension (GAIE) inference intent into deterministic Secure Production Identity Framework for Everyone (SPIFFE) identities.
+description: Archived project documentation. Kleym translates Gateway API Inference Extension (GAIE) inference intent into deterministic Secure Production Identity Framework for Everyone (SPIFFE) identities.
 cascade:
   type: docs
 aliases:
   - /operator/
 ---
+
+> **Kleym is archived and no longer maintained.** This documentation is preserved for reference and may become outdated. See the [README](https://github.com/sonda-red/kleym#readme) for the story behind the project and its archival.
 
 <div class="kleym-about-mark">
   <img src="/images/sondrd-512.png" alt="Sonda Red square logo" width="180" height="180">
