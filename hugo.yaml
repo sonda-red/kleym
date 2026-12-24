@@ -86,6 +86,9 @@ params:
   images:
     - "/images/og/kleym.png"
 
+  banner:
+    message: "Kleym is archived and no longer maintained. [Read more](https://github.com/sonda-red/kleym#readme)."
+
   navbar:
     displayTitle: true
     displayLogo: true

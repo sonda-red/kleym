@@ -26,6 +26,13 @@
   </a>
 </p>
 
+> [!IMPORTANT]
+> **Kleym is archived and no longer maintained.**
+>
+> Kleym began as a way to learn about Kubernetes operators, SPIFFE and SPIRE, and AI inference infrastructure in one project. As a learning exercise, it worked remarkably well. As software, it proved difficult to make substantially more useful than an elaborate `ClusterSPIFFEID` generator.
+>
+> Along the way, my interests shifted toward SPIFFE ID construction and custom SPIRE workload attestors, especially for workloads with GPU-related selector requirements. After considering whether to continue, I decided that Kleym had served its original purpose and that I was comfortable leaving it here.
+
 Kleym connects Gateway API Inference Extension (GAIE) [`InferencePool`](https://gateway-api-inference-extension.sigs.k8s.io/api-types/inferencepool/) resources to SPIFFE workload identity for Kubernetes.
 
 The in-cluster `kleym-operator` watches `InferencePool` workload intent, then compiles that intent into deterministic SPIFFE identities and materializes them as SPIRE Controller Manager `ClusterSPIFFEID` resources. The companion `kleym` CLI is a read-only inspection tool for the rendered identity state.
